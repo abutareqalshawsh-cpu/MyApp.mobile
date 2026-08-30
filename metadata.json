@@ -1,0 +1,6 @@
+{
+  "name": "جامعة الناصر - Al-Nasser",
+  "description": "Al-Nasser University Smart Student Portal - منصة المساعد الجامعي الذكي لجامعة الناصر في اليمن",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
